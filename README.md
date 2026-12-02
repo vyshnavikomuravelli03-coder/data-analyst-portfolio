@@ -40,31 +40,31 @@ Other Tools
 - Google Colab
 - GitHub
 
-📂 Data Analytics Projects
+📂 My Data Analytics Projects
 
-1. Product Review & Customer Sentiment Analysis
+1. Product Launch Performance Analysis
 
-Analyzed product reviews and customer feedback to explore sentiment patterns and customer opinions.
+Analyzing product launch performance and generating business insights.
 
-Tools: Python, SQL, Pandas, NumPy, Data Visualization
+🔗 "View Project on GitHub" (https://github.com/vyshnavikomuravelli03-coder/Product-Launch-Performance-Analysis)
 
-2. Food Delivery & Customer Experience Analysis
+2. HR Analytics – Employee Attrition Analysis
 
-Explored food delivery data to understand customer experience, delivery patterns and business performance.
+Exploring employee attrition patterns and workforce analytics.
 
-Tools: Python, SQL, Pandas, Data Visualization
+🔗 "View Project on GitHub" (https://github.com/vyshnavikomuravelli03-coder/HR-Analytics-Employee-Attrition-Analysis)
 
-3. Product Launch Performance Analysis
+3. Food Delivery – Customer Experience Analysis
 
-Analyzed product launch performance and explored business insights through data analysis and visualization.
+Analyzing food delivery operations and customer experience.
 
-Tools: Python, SQL, Pandas, Plotly
+🔗 "View Project on GitHub" (https://github.com/vyshnavikomuravelli03-coder/Food-Delivery-Customer-Experience-Analysis)
 
-4. Additional Analytics Projects
+4. E-commerce Product Review & Sentiment Analysis
 
-More projects and portfolio updates will be added here as they are completed and published.
+Exploring product reviews, customer feedback and sentiment patterns.
 
-💼 Freelance Services
+🔗 "View Project on GitHub" (https://github.com/vyshnavikomuravelli03-coder/Ecommerce-Product-Review-Sentiment-Analysis)                                                                                                                                                                                                 💼 Freelance Services
 
 - Data Cleaning and Preprocessing
 - Exploratory Data Analysis (EDA)
